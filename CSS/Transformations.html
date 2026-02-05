@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformations in CSS</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+            /* transform: translate(100px,0px);
+            transform: translate(0px,300px);
+            transform: translate(300px,300px); */
+            /* transform: translate(-7px,300px); */
+            /* transform: translate(-15px,-15px);  */
+            /* transform: translate(10%,50%);  */
+            /* transform: scale(2); */
+            /* try:- transition-property: width, height;
+            transition-duration: 3s; */
+        }
+        
+        div:hover {
+            /* transform: scale(2); */
+            /* transition-duration: 2s; */
+            /* transition-timing-function: ease-in;
+            transition-delay: 1s; */
+            /* transform: rotate(45deg); */
+            /* Note: transform: rotate(-45deg); --- anti clock wise */
+            /* Note: transform: rotate(45deg); --- clockwise */
+            /* width: 200px;
+            height: 200px; */
+            /* anticlock wise */
+            /* transform: skew(45deg, -45deg);  */
+            /* clock wise */
+            /* transform: skew(45deg, 45deg);  */
+
+            transform-origin: bottom right;
+            transform: rotate(30deg);
+        }
+
+    </style>
+
+<!-- Note: x axis = +Ve right -Ve left y axis = +Ve bottom -Ve top  -->
+
+<!-- Note: when ever u give positive values it moves to right and down, when ever u give negative values it starts moving the values towards left or up  -->
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulations</title>
+    <style>
+        div {
+            height: 100px; width: 200px; padding: 10px; margin: 10px; border: 2px solid red; background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Our DOM</h1>
+    <button onclick="addBox()">Add Box</button>
+    <button onclick="removeBox()">Remove Box</button>
+    <script> 
+        function addBox() {
+            b = document.querySelector("body"); // To target the body(parent), using querySelector.
+            myDiv = document.createElement("div");
+            b.appendChild(myDiv);
+        }
+
+        function removeBox() {
+            b = document.querySelector("body");
+            divItem = document.querySelector("div"); // To target the div(child), using querySelector.
+            b.removeChild(divItem);
+        }
+    </script>
+</body>
+</html>

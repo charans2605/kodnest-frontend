@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Query Selector</title>
+</head>
+<body>
+    <!-- <h1> Hi 1</h1>
+    <h1> Hi 2</h1>
+    <h1> Hi 3</h1>
+    <h1> Hi 4</h1> -->
+
+    <h1 id = "title"> Hi 1</h1>
+    <h1> Hi 2</h1>
+    <h1 id = "title"> Hi 3</h1>
+    <h1> Hi 4</h1>
+    <script>
+        
+        //Query SelectorAll
+        const p = document.querySelectorAll("#title"); // id can be written inside the querySelectorAll using # symbol instead of id.
+        p.forEach((t) => {
+            t.style.backgroundColor = "yellow";
+        })
+
+// Note: when ever it returns me the 'Node list' then I have to use 'forEach loop' to access each element and perform the operation on it.
+// Note: when ever it returns me the 'html collection' then I have to use 'for loop' to access each element and perform the operation on it, but i cannot use forEach here.
+
+        const hh = document.querySelectorAll("h1");
+        hh.forEach((h1) => {
+            h1.style.color = "red";
+        })
+
+        
+        //Query Selector
+
+        document.querySelector("h1").innerHTML = "<i>Hello <span style='color:blue'> 1 </span></i>";
+        // const h = document.querySelector("h1");
+        // h.innerHTML = "<i>Hello <span style='color:blue'> 1 </span></i>";
+        // h.style.color = "red";
+    </script>
+</body>
+</html>

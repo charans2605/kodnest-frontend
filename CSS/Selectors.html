@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element Selector */
+        h2 {
+            color: red;
+            background-color:blue;
+        }
+
+        /* Universal Selector */
+
+        * {
+            font-style: italic;
+            background-color: black;
+            color: white;
+        }
+
+
+        /* Group Selector */
+
+        #p1, #p3, h2 {
+            text-decoration: underline;
+        }
+
+        /*-- #p1, #p3, #p4, #p5, h2 {
+            text-decoration: underline;
+        }    */
+        
+        /*-- Id Selector 
+        #p1 {
+            text-decoration: underline;
+        }    */
+
+        /* Class Selector */
+        .yp {
+            background-color: yellow;
+            color: black;
+        }
+        .centeral {
+            text-align: center;
+        }
+    </style>
+     <!-- Universal selector(*)-->
+     <!-- Type Selector or element Selector -->
+     <!-- #p1, #p3, #p4, #p5, h2 {
+            text-decoration: underline;
+        }    -->
+</head>
+<body>
+    <h2>Types of selectors</h2>
+    <p id="p1" class="centeral">para 1</p>
+    <p class="yp centeral">para 2</p>
+    <p id="p3" class="centeral">para 3</p>
+    <p id="p4" class="yp">para 4</p>
+    <p id="p5" class="centeral">para 5</p>
+
+</body>
+</html>

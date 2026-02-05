@@ -1,0 +1,49 @@
+   /* Element Selector */
+        h2 {
+            color: red;
+            background-color:blue;
+        }
+
+        /* Universal Selector */
+
+        * {
+            font-style: italic;
+            background-color: black;
+            color: white;
+        }
+        
+        body {
+                background-color: blueviolet;
+             
+        }
+
+        /* Group Selector */
+
+
+        #p1, #p3, h2 {
+            text-decoration: underline;
+        }
+        
+        #p1 {
+            text-align:justify;
+            text-decoration:line-through;
+        }
+
+
+        /*-- #p1, #p3, #p4, #p5, h2 {
+            text-decoration: underline;
+        }    */
+        
+        /*-- Id Selector 
+        #p1 {
+            text-decoration: underline;
+        }    */
+
+        /* Class Selector */
+        .yp {
+            background-color: yellow;
+            color: black;
+        }
+        .centeral {
+            text-align: center;
+        }

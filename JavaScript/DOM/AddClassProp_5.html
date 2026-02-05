@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class List Properties</title>
+    <style> 
+        .highlight {
+            background-color: aqua;
+            color: red;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2 id = "heading">Hello I Get Styles</h2>
+
+    <button onclick="addHighlight()"> Add Highlight</button>
+    <button onclick="removeHighlight()"> Remove Highlight</button>
+    <button onclick="toggleHighlight()"> Toggle Highlight</button>
+    <button onclick="checkHighlight()"> Check Highlight</button>
+
+    <script>
+        h = document.getElementById("heading");
+        function addHighlight() {
+            h.classList.add("highlight");
+        }
+
+        function removeHighlight() {
+            h.classList.remove("highlight");
+        }
+
+        function toggleHighlight() {
+            h.classList.toggle("highlight");
+        }
+
+        function checkHighlight() {
+           if(h.classList.contains("highlight")) {
+            alert("Highlight class is present");
+           }
+           else {
+            alert("Highlight class is not present");
+           }
+        }
+
+
+
+    </script>
+
+</body>
+</html>

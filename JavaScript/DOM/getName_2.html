@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get element by name </title>
+
+</head>
+<body>
+   
+    <input type = "text" name = "username"> 
+    <button onclick = "showValue()" > Click here</button>
+    
+    <p id = "Output">Displayed value here</p>
+
+    <script>
+        function showValue() {
+            let x = document.getElementsByName("username")[0].value;
+            document.getElementById("Output").innerText = x;
+        }
+    </script>
+
+
+    <script src = "HOF/HOF-Clousers.js"></script>
+</body>
+</htmL>

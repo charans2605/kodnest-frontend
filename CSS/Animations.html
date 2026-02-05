@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations in CSS</title>
+    <style>
+        body {
+            /* background-color: aqua; */
+            animation-name: changecolor;
+            animation-duration: 8s; /* Using this the animation works on changing color */
+            /* animation-delay: 2s; */
+            /* animation-iteration-count: infinite; */
+            /* animation-timing-function: ease;  */ /* start slow fast slow end */
+        }
+        /* Animation here is @keyframes and animation name is changecolor */
+
+        h1 {
+            animation-name: fadeIn;
+            animation-name: fadeOut;
+            /* animation-name: changecolor; */
+            animation-duration: 8s;
+        }
+        @keyframes changecolor {
+            /* from {background-color: blue;}
+            to {background-color: red;} */
+            0% {background-color:rgb(208, 220, 208);}
+            25% {background-color:aqua;}
+            50% {background-color:rgb(238, 192, 9);}
+            75% {background-color:magenta;}
+            100% {background-color:blue}
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+        /* @keyframes fadeOut {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        } */
+    </style>
+</head>
+<body>
+    <h1>Animations in CSS</h1>
+</body>
+</html>

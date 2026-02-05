@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms</title>
+</head>
+<body>
+    <h2>Captcha Form</h2>
+    <form>
+        <label for="Un">User Name * :</label>
+        <input type="text" id="Un" placeholder="Enter your name" name="username" required>
+        <br>
+        <br>
+        <label for="pwd">Password * :</label>
+        <input type="password" id="pwd" placeholder="atleast 8 characters long" name="password" required>
+        <br>
+        <br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" placeholder="Enter your email address" name="email">
+        <br>
+        <br>
+        <label for="age">Age :</label>
+        <input type="number" min="18" max="60" id="age" name="age">
+        <br>
+        <br>
+        <label for="Captcha">Captcha * :</label>
+        <input type="text" id="Captcha" placeholder="Enter Captcha" required name="UserCaptcha" title="Captcha - 4Rjg6h">
+        <br>
+        <br>
+        <input type="submit">
+        <input type="reset">
+        <button>Cancel</button>
+       <!--<button type="submit">Submit</button>
+        <button type="reset">Reset</button>--> 
+    </form>
+</body>
+</html>

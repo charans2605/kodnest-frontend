@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name and Password Validation</title>
+</head>
+<body>
+    <form>
+        <!-- empty, letter < 2, !>15, letters and special and _ -->
+        <label for="user">Username: </label>
+        <input type="text" id="user" name="username">
+        <br>
+        <br>
+        <label for="pwd">Password: </label>
+        <input type="password" id="pwd" name="password">
+        <br>
+        <br>
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="email">
+        <br>
+        <p style="color: red;" id="error"></p>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        // Username Validation
+
+       f = document.querySelector("form");
+       f.addEventListener("submit", (event) => {
+        event.preventDefault();  // Data reset
+        let un = document.getElementById("user").value.trim();
+        let unRegex = /^[A-Za-z_]+$/
+        if (un === "") {
+            // alert("Username cannot be empty");
+            document.getElementById("error").innerText = "Username Cannot be empty";
+        } else if(un.length < 2) {
+            alert("Name cannot be less than 2 characters");
+        } else if(un.length > 15) {
+            alert("Name cannot be more than 15 characters");
+        } else if(!unRegex.test(un)) {
+            alert("Name should contain only characters and _ ");
+        } else {
+            alert("Valid name");
+        }
+
+        // Password Validation
+
+        let pswd = document.getElementById("pwd").value.trim();
+        let pwdPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Zaz\d@$!%*?&]{8,}$/;
+        if (!pwdPattern.test(pswd)) {
+            alert("Password must be atleast 8 characters long and include any number of letters and numbers and include special characters such as [@$!%*?&]");
+        } else {
+            alert("Password is valid");
+        }
+
+        // Email Validation
+
+        let email = document.getElementById("email").value.trim();
+        let emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        if (!emailPattern.test(email)) {
+            alert("Invalid Email");
+        } else {
+            alert("Valid Email");
+        }
+       });
+    </script>
+</body>
+</html>

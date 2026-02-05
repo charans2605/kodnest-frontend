@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+<body>
+    <form>
+        <!-- empty, letter < 2, !>15, letters and special and _ -->
+        <label for="user">Username: </label>
+        <input type="text" id="user" name="username">
+        <br>
+        <p style="color: red;" id="error"></p>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+       f = document.querySelector("form");
+       f.addEventListener("submit", (event) => {
+        event.preventDefault();  // Data reset
+        let un = document.getElementById("user").value.trim();
+        let unRegex = /^[A-Za-z_]+$/
+        if (un === "") {
+            // alert("Username cannot be empty");
+            document.getElementById("error").innerText = "Username Cannot be empty";
+        } else if(un.length < 2) {
+            alert("Name cannot be less than 2 characters");
+        } else if(un.length > 15) {
+            alert("Name cannot be more than 15 characters");
+        } else if(!unRegex.test(un)) {
+            alert("Name should contain only characters and _ ");
+        } else {
+            alert("Valid name");
+        }
+       });
+    </script>
+</body>
+</html>

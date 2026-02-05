@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms</title>
+</head>
+<body>
+    <h2>Captcha Form</h2>
+    <form>
+        <!-- Check Box -->
+        <label>
+            <input type="checkbox" name="option1" value="html"> HTML
+        </label>
+        <label>
+            <input type="checkbox" name="option2" value="css"> CSS
+        </label>
+        <label>
+            <input type="checkbox" name="option3" value="js"> JS
+        </label>
+        <br>
+        <br>
+        <!-- Radio Input-->
+        <label>Gender :</label>
+        <input type="radio" name="Gender" value="male">Male
+        <input type="radio" name="Gender" value="female">female
+        <input type="radio" name="Gender" value="others">Others
+        <br><br>
+        <!-- File input-->
+        <label for="file"> Upload resume :</label>
+        <input type="file" id="file" name="file" accept=".pdf">
+        <br>
+        <br>
+        <!-- Range input -->
+        <label for="vol">Volume :</label>
+        <input type="range" id="vol" name="volume" min="1" max="10">
+        <br>
+        <br>
+        <input type="submit">
+        <input type="reset">
+        <button>Cancel</button>
+    </form>
+</body>
+</html>

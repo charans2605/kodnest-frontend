@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popups</title>
+</head>
+<body>
+    <script>
+        alert("You need to click on ok");
+        // confirm("Press a button!\nEither OK or Cancel.");
+        let res = confirm("Press a button!\nEither OK or Cancel.");
+        document.writeln(res);
+        document.writeln("<br>");
+
+        // Alert   
+        alert("This is an Alert Box!");
+      
+
+        // Confirm 
+        let choice = confirm("Do you want to continue?");
+        document.writeln("User clicked on " + choice);
+        alert("You chose: " + (choice ? "OK" : "Cancel"));
+        document.writeln("<br>");
+
+        // prompt
+        let name = prompt("Enter your name:");
+        alert(name ? "Hello, " + name + "!" : "You didn't enter anything.");
+
+    </script>
+</body>
+</html>

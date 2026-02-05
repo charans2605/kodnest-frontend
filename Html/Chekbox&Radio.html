@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms</title>
+</head>
+<body>
+    <h2>Captcha Form</h2>
+    <form>
+        <label for="Un">User Name :</label>
+        <input type="text" id="Un" placeholder="Enter your name" name="username" >
+        <br>
+        <br>
+        <label for="pwd">Password * :</label>
+        <input type="password" id="pwd" placeholder="atleast 8 characters long" name="password" required>
+        <br>
+        <br>
+        <!-- Check Box -->
+        <label>
+            <input type="checkbox" name="option1" value="html"> HTML
+        </label>
+        <label>
+            <input type="checkbox" name="option1" value="css"> CSS
+        </label>
+        <label>
+            <input type="checkbox" name="option1" value="js"> JS
+        </label>
+        <br>
+        <br>
+        <!-- Radio Input-->
+        <label>Gender :</label>
+        <input type="radio" name="Gender" value="male">Male
+        <input type="radio" name="Gender" value="female">female
+        <input type="radio" name="Gender" value="others">Others
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+        <button>Cancel</button>
+    </form>
+</body>
+</html>

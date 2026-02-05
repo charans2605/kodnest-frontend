@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to Js</title>
+    <!-- Inside head -->
+    <!-- Note: Placing Inside the head yes, but not best way -->
+     
+    <!-- External file -->
+    <script src="ExterJS.js"></script>
+</head>
+<body>
+    <!-- Inside body -->
+    <!-- Note: Placing Inside the body yes, but before closing of body tag -->
+    <button onclick="func()">Click me</button>
+    <!-- Internal js -->
+      <script>
+        function func() {
+            alert("I got executed");
+        }
+        console.log("Welcome to Js");
+        document.write("<br>");
+        document.writeln("Welcome to Js");
+        document.write("<br>");
+        document.writeln("Welcome to Js");
+        document.write("<br>");
+        // loosely typed 
+        document.writeln("<h1>Welcome to Js</h1>")
+        document.write("<br>");
+        document.writeln(4+6+"hello"+6+9);
+    </script>
+</body>
+</html>
+<!-- Note: Placing Outside the html yes, but not recomended -->
+<!-- Outside body -->
+  <!-- <script>
+        console.log("Welcome to Js");
+        document.writeln("Welcome to Js");
+        document.write("<br>");
+        document.writeln("Welcome to Js");
+        document.write("<br>");
+        // loosely typed 
+        document.writeln("<h1>Welcome to Js</h1>")
+        document.write("<br>");
+        document.writeln(4+6+"hello"+6+9);
+    </script> -->

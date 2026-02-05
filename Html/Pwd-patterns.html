@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern validation</title>
+</head>
+<body>
+    <form>
+        <label for="un">username</label>
+        <input type="text" id="un" name="un" placeholder="Charan" pattern="^[A-Z]{1}[a-z]{1,100}$">
+        <br>
+        <br>
+        <!-- Home work -->
+        <label for="fn">Full name</label>
+        <input type="text" id="fn" name="fn" placeholder="Enter full name" pattern="^[A-z]{1}[a-z]{1,}+[]{1}[A-z]{1}[a-z]{1,}+[]{1}[A-z]{1}[a-z]{1,}$">
+        <br><br>
+        <!--Phone number -->
+        <h3>Phone number pattern = +91 990-111-3456 </h3>
+        <label for="num">Phone no pattern: </label>
+        <input type="text" id="num" name="ph" pattern="^\+91\s\d{3}-\d{3}-\d{4}$">
+        <br>
+        <br>
+        <!-- Password validation
+          basic => .{8,} -->
+        <label for="pwd">Password: </label>
+        <input type="text" id="pwd" name="pwd" pattern="^.{8,}$" title="atleast 8 charachters">
+        <br>
+        <br>
+        <!-- Password validation
+          with special characters or without lookaheads => [A-Za-z\d@$!%*?&#]{8,} -->
+        <label for="pwd">New Password : </label>
+        <input type="text" id="pwd" name="pwd" pattern="^[A-Za-z\d@$!%*?&#]{8,}$" title="atleast 8 charachters">
+        <br>
+        <br>
+        <!-- Password validation
+          with lookaheads =>  -->
+        <label for="pwd">Password type 2 : </label>
+        <input type="text" id="pwd" name="pwd" pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)[A-Za-z\d]{8,}$" title="atleast 8 charachters">
+        <br>
+        <br>
+        <label for="pwd">Password type 3 : </label>
+        <input type="text" id="pwd" name="pwd" pattern="^(?=[A-Z]){1}(?=[a-z]){1}[A-Za-z]{8,}$" title="atleast 8 charachters">
+        <br>
+        <br>
+        <label for="pwd">Password type 4 : </label>
+        <input type="text" id="pwd" name="pwd" pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&#])[A-Za-z\d@$!%*?&#]{12,}$" title="atleast 12 charachters">
+        <br>
+        <br>
+        <label for="pwd">Password type 5 task : </label>
+        <input type="text" id="pwd" name="pwd" pattern="^(?=.*\d){2,}(?=.*[A-Z]){2,}(?=.*[!#%*])[A-Za-z\d!#%*]{10,}$" title="atleast 10 charachters">
+        <br>
+        <br>
+        <!--Email validation -->
+        <label for="mail">Email Validation : </label>
+        <input type="email" id="mail" name="mail" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" placeholder="charan@gmail.com" title="atleast 10 charachters">
+        <br>
+        <br>
+        <input type="submit">
+        <input type="reset">
+    </form>
+</body>
+</html>

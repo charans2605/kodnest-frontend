@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Events Example</title>
+    <style>
+        body {
+            height: 2000px; /* to make page scrollable */
+            margin: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        #box {
+            width: 100px;
+            height: 100px;
+            background: lightblue;
+            text-align: center;
+            line-height: 100px;
+            font-size: 20px;
+            position: static;
+            top: 0;
+        }
+    </style>
+    
+</head>
+<body>
+    <div id = "box">Resize or Scroll the Window</div>
+
+    <script>
+        // Window Events
+        
+        // 1. DOMContentLoaded
+        document.addEventListener('DOMContentLoaded', () => {
+            alert('✅ DOM full loaded and parsed');
+        });
+
+        // 2. resize
+        window.addEventListener('resize', () => {
+            console.log('Window resized');
+        });
+
+        // 3. scroll
+        window.addEventListener('scroll', () => {
+            console.log('User is scrolling!');
+        });
+
+    </script>
+</body>
+</html>

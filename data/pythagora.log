@@ -1,0 +1,195 @@
+2025-09-19T06:14:11.700Z INFO SharedStateManager initialized
+2025-09-19T06:14:11.701Z INFO [Migration] Checking for database migration...
+2025-09-19T06:14:11.744Z INFO [Migration] Old database detected, running migration...
+2025-09-19T06:14:11.748Z INFO [Migration] Creating temporary database with new schema...
+2025-09-19T06:14:14.958Z INFO [Migration] Starting migration from Python SQLAlchemy to TypeScript Prisma...
+2025-09-19T06:14:14.964Z INFO [Migration] Created backup at: c:\Users\chara\OneDrive\Desktop\IBM\pythagora-core\data\database\pythagora.db.backup-1758262454959
+2025-09-19T06:14:14.970Z INFO [Migration] Found 1 projects to migrate
+2025-09-19T06:14:14.974Z INFO [Migration] Migrating project: blog application (9f736ee6fbed49d2b126165f0429438a)
+2025-09-19T06:14:14.986Z INFO [Migration] Found last project state: 948bcdd1a1444275936c8865ae38f92a (step 5)
+2025-09-19T06:14:15.005Z ERROR [Migration] Failed to migrate project blog application:
+Error: PrismaClientInitializationError: 
+Invalid `this.prisma.project.create()` invocation in
+c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\db\migration\migrateFromPython.js:155:58
+
+  152 const specification = this.getSpecification(db, lastProjectState.specification_id);
+  153 const knowledgeBase = this.getKnowledgeBase(db, lastProjectState.knowledge_base_id);
+  154 // Create new project with formatted UUID
+→ 155 const newProject = await this.prisma.project.create(
+Prisma Client could not locate the Query Engine for runtime "windows".
+
+This is likely caused by tooling that has not copied "query_engine-windows.dll.node" to the deployment folder.
+Ensure that you ran `prisma generate` and that "query_engine-windows.dll.node" has been copied to "..\..\..\..\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma".
+
+We would appreciate if you could take the time to share some information with us.
+Please help us by answering a few questions: https://pris.ly/engine-not-found-tooling-investigation
+
+The following locations have been searched:
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\@prisma\client
+  /home/runner/work/gpt-pilot-vs-code-extension/gpt-pilot-vs-code-extension/src/generated/prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\.prisma\client
+  /tmp/prisma-engines
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma
+2025-09-19T06:14:15.007Z ERROR [Migration] Migration failed:
+Error: PrismaClientInitializationError: 
+Invalid `this.prisma.project.create()` invocation in
+c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\db\migration\migrateFromPython.js:155:58
+
+  152 const specification = this.getSpecification(db, lastProjectState.specification_id);
+  153 const knowledgeBase = this.getKnowledgeBase(db, lastProjectState.knowledge_base_id);
+  154 // Create new project with formatted UUID
+→ 155 const newProject = await this.prisma.project.create(
+Prisma Client could not locate the Query Engine for runtime "windows".
+
+This is likely caused by tooling that has not copied "query_engine-windows.dll.node" to the deployment folder.
+Ensure that you ran `prisma generate` and that "query_engine-windows.dll.node" has been copied to "..\..\..\..\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma".
+
+We would appreciate if you could take the time to share some information with us.
+Please help us by answering a few questions: https://pris.ly/engine-not-found-tooling-investigation
+
+The following locations have been searched:
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\@prisma\client
+  /home/runner/work/gpt-pilot-vs-code-extension/gpt-pilot-vs-code-extension/src/generated/prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\.prisma\client
+  /tmp/prisma-engines
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma
+2025-09-19T06:14:15.009Z INFO [Migration] Backup preserved at: c:\Users\chara\OneDrive\Desktop\IBM\pythagora-core\data\database\pythagora.db.backup-1758262454959
+2025-09-19T06:14:15.010Z ERROR [Migration] Migration failed:
+Error: PrismaClientInitializationError: 
+Invalid `this.prisma.project.create()` invocation in
+c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\db\migration\migrateFromPython.js:155:58
+
+  152 const specification = this.getSpecification(db, lastProjectState.specification_id);
+  153 const knowledgeBase = this.getKnowledgeBase(db, lastProjectState.knowledge_base_id);
+  154 // Create new project with formatted UUID
+→ 155 const newProject = await this.prisma.project.create(
+Prisma Client could not locate the Query Engine for runtime "windows".
+
+This is likely caused by tooling that has not copied "query_engine-windows.dll.node" to the deployment folder.
+Ensure that you ran `prisma generate` and that "query_engine-windows.dll.node" has been copied to "..\..\..\..\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma".
+
+We would appreciate if you could take the time to share some information with us.
+Please help us by answering a few questions: https://pris.ly/engine-not-found-tooling-investigation
+
+The following locations have been searched:
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\@prisma\client
+  /home/runner/work/gpt-pilot-vs-code-extension/gpt-pilot-vs-code-extension/src/generated/prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\.prisma\client
+  /tmp/prisma-engines
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma
+2025-09-19T06:14:15.012Z ERROR [Migration] Error during migration check/execution:
+Error: PrismaClientInitializationError: 
+Invalid `this.prisma.project.create()` invocation in
+c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\db\migration\migrateFromPython.js:155:58
+
+  152 const specification = this.getSpecification(db, lastProjectState.specification_id);
+  153 const knowledgeBase = this.getKnowledgeBase(db, lastProjectState.knowledge_base_id);
+  154 // Create new project with formatted UUID
+→ 155 const newProject = await this.prisma.project.create(
+Prisma Client could not locate the Query Engine for runtime "windows".
+
+This is likely caused by tooling that has not copied "query_engine-windows.dll.node" to the deployment folder.
+Ensure that you ran `prisma generate` and that "query_engine-windows.dll.node" has been copied to "..\..\..\..\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma".
+
+We would appreciate if you could take the time to share some information with us.
+Please help us by answering a few questions: https://pris.ly/engine-not-found-tooling-investigation
+
+The following locations have been searched:
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\@prisma\client
+  /home/runner/work/gpt-pilot-vs-code-extension/gpt-pilot-vs-code-extension/src/generated/prisma
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\.prisma\client
+  /tmp/prisma-engines
+  c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma
+2025-09-19T06:14:15.013Z INFO [MainProvider] Creating new MainProvider instance...
+2025-09-19T06:14:15.019Z INFO [c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4] Project root:
+2025-09-19T06:14:15.021Z INFO [c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma] Schema path:
+2025-09-19T06:14:15.023Z INFO [file:c:\Users\chara\OneDrive\Desktop\IBM\pythagora-core\data\database\pythagora.db] Database URL:
+2025-09-19T06:14:15.025Z INFO [true] Schema exists:
+2025-09-19T06:14:15.027Z INFO Running prisma generate first...
+2025-09-19T06:14:36.126Z INFO SharedStateManager initialized
+2025-09-19T06:14:36.129Z INFO [Migration] Checking for database migration...
+2026-01-20T11:00:08.695Z INFO Is remote: false
+2026-01-20T11:00:08.698Z INFO Starting Local. Installation path: c:\Users\chara\OneDrive\Desktop\IBM
+2026-01-20T11:00:08.700Z INFO [MainProvider] Creating new MainProvider instance...
+2026-01-20T11:00:08.701Z INFO [TabsManager] Code view listener set up at initialization
+2026-01-20T11:00:08.703Z INFO Installation path exists: c:\Users\chara\OneDrive\Desktop\IBM
+2026-01-20T11:00:08.703Z INFO Initializing database with URL: file:c:\Users\chara\OneDrive\Desktop\IBM\pythagora-core\data\database\pythagora.db
+2026-01-20T11:00:08.707Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-01-20T11:00:08.707Z INFO Database initialized successfully
+2026-01-20T11:00:08.709Z INFO [Migration] Checking for database migration...
+2026-01-20T11:00:09.081Z INFO [Migration] No migration needed
+2026-01-20T11:00:16.718Z INFO [TabsManager] First file opened, triggering split view
+2026-01-20T11:00:16.719Z INFO [MainProvider] First file opened, creating split view
+2026-01-20T11:00:18.291Z INFO [TabsManager] First file opened, triggering split view
+2026-01-20T11:00:18.292Z INFO [MainProvider] First file opened, creating split view
+2026-01-20T11:00:34.547Z INFO [TabsManager] First file opened, triggering split view
+2026-01-20T11:00:34.550Z INFO [MainProvider] First file opened, creating split view
+2026-01-20T11:00:37.999Z INFO [TabsManager] First file opened, triggering split view
+2026-01-20T11:00:38.002Z INFO [MainProvider] First file opened, creating split view
+2026-01-20T11:01:04.186Z INFO [TabsManager] First file opened, triggering split view
+2026-01-20T11:01:04.187Z INFO [MainProvider] First file opened, creating split view
+2026-01-20T11:29:01.834Z INFO Closing entire Pythagora extension...
+2026-01-20T11:29:01.853Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+	at new OU (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120707)
+	at AE.U (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125317)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122811)
+	at mA.g (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:41231)
+	at mA.executeCommand (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:40735)
+	at Object.executeCommand (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:213:102115)
+	at closeEntirePythagoraExtension (c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+	at Object.deactivate (c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+	at kK.eb (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:11850)
+	at file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+	at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}
+2026-01-20T11:29:11.357Z INFO Is remote: false
+2026-01-20T11:29:11.358Z INFO Starting Local. Installation path: c:\Users\chara\OneDrive\Desktop\IBM
+2026-01-20T11:29:11.360Z INFO [MainProvider] Creating new MainProvider instance...
+2026-01-20T11:29:11.362Z INFO [TabsManager] Code view listener set up at initialization
+2026-01-20T11:29:11.364Z INFO Installation path exists: c:\Users\chara\OneDrive\Desktop\IBM
+2026-01-20T11:29:11.365Z INFO Initializing database with URL: file:c:\Users\chara\OneDrive\Desktop\IBM\pythagora-core\data\database\pythagora.db
+2026-01-20T11:29:11.372Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-01-20T11:29:11.373Z INFO Database initialized successfully
+2026-01-20T11:29:11.374Z INFO [Migration] Checking for database migration...
+2026-01-20T11:29:11.481Z INFO [Migration] No migration needed
+2026-01-20T11:29:51.881Z INFO Closing entire Pythagora extension...
+2026-01-20T11:29:51.884Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+	at new OU (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120707)
+	at AE.U (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125317)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122811)
+	at mA.g (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:41231)
+	at mA.executeCommand (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:40735)
+	at Object.executeCommand (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:213:102115)
+	at closeEntirePythagoraExtension (c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+	at Object.deactivate (c:\Users\chara\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+	at kK.eb (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:11850)
+	at file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///c:/Users/chara/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+Extra context: {
+  "message": "Canceled"
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulating Attributes</title>
+</head>
+<body>
+    <a href = "https://www.kodnest.com" id="anchor">Go to Kodnest</a>
+
+    <br>
+    <br>
+
+    <button onclick="setattr()"> Set Attributes</button>
+    <button onclick="getattr()"> Get Attributes</button>
+    <button onclick="removeattr()"> Remove Attributes</button>
+
+    <script>
+        a = document.getElementById("anchor");
+         
+        function setattr() {
+            a.setAttribute("href", "https://www.google.com");
+            a.textContent = "Go to Google";
+        }
+
+        function getattr() {
+            alert(a.getAttribute("href"));
+        }
+
+        function removeattr() {
+            alert(a.removeAttribute("href"));
+            // a.removeAttribute("href")
+        }
+    </script>
+</body>
+</html>

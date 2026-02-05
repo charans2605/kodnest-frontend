@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM in Js</title>
+</head>
+<body>
+    <h1>Hello</h1>
+    <h1>Charan</h1>
+    <h1>Kumar</h1>
+    <p class = "paras">This is a paragraph1</p>
+    <p id = "para" class = "paras">This is a paragraph4</p>
+    <p class = "paras">This is a paragraph3</p>
+    
+    <button onclick="change()">Click me</button> <!-- to call the function change when the button is clicked  --> 
+
+    <script>
+        document.getElementById("para").innerText = "This is a paragraph2";
+        const paras = document.getElementsByClassName("paras");
+        for (let i = 0; i <= paras.length; i++) {
+            paras[i].style.backgroundColor = "yellow";
+        }
+
+        // Array.from(paras).forEach((p) => {
+        //     p.style.backgroundColor = "yellow";
+        // });
+
+        function change() {
+        document.getElementsByTagName("h1")[0].innerText = "Cherry";
+        document.getElementsByTagName("h1")[0].style.color = "red";
+
+        const h = document.getElementsByTagName("h1");
+        for (let heading = 0; heading < h.length; heading++) {
+            h[heading].style.backgroundColor = "green";
+        }
+
+        // Note: Here for loop is used to apply same style to all h1 elements
+
+        //   for (let i = 0; i < h.length; i++) {
+        //     h[i].style.backgroundColor = "green";
+        // }
+
+        h[0].textContent = "Hi"; // 
+        h[0].style.fontSize = "30px";
+        // h[1].style.backgroundColor = "gray";
+        // h[2].style.textAlign = "center";
+        // h[2].style.textAlign = "center";
+        }
+    </script>
+</body> 
+</html>
+
+<!-- Note: what ever need to change that would be stored in the function called change() and when we click the button, the function is executed and changes are applied to the DOM elements. onclick is used in the button element to apply changes when button is clicked.  -->

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations</title>
+    <style>
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+            position: relative;
+            animation-name: anime;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            text-align: center;
+            padding: 20px;
+            align-content: center;
+            color: white;
+        }
+
+        @keyframes anime {
+            0% {background-color:aqua; left: 0px; top: 0px;}
+            25% {background-color:rgb(104, 8, 193); left: 200px; top: 0px;}
+            50% {background-color:rgb(134, 5, 61); left: 200px; top: 200px;}
+            75% {background-color:rgb(5, 224, 49); left: 0px; top: 200px;}
+            100% {background-color:rgb(199, 81, 3); left: 0px; top: 0px;}
+        }
+    </style>
+</head>
+<body>
+    <div>CSS Animations</div>
+</body>
+</html>

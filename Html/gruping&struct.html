@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms</title>
+</head>
+<body>
+    <h2>Html Forms</h2>
+    <form>
+        <!-- Field set element and Legend -->
+        <fieldset>
+        <legend>Personal Information</legend>
+        <label for="Un">User Name :</label>
+        <input type="text" id="Un" placeholder="Enter your name" name="username" >
+        <br>
+        <br>
+        <label for="pwd">Password * :</label>
+        <input type="password" id="pwd" placeholder="atleast 8 characters long" name="password" required>
+        </fieldset>
+        <br>
+        <br>
+        <!-- Check Box -->
+        <label>
+            <input type="checkbox" name="option1" value="html"> HTML
+        </label>
+        <label>
+            <input type="checkbox" name="option1" value="css"> CSS
+        </label>
+        <label>
+            <input type="checkbox" name="option1" value="js"> JS
+        </label>
+        <br>
+        <br>
+        <!-- Radio Input-->
+        <label>Gender :</label>
+        <input type="radio" name="Gender" value="male">Male
+        <input type="radio" name="Gender" value="female">female
+        <input type="radio" name="Gender" value="others">Others
+        <br><br>
+        <!-- Grouping and structuring-->
+        <label for="skills">choose your skills :</label>
+        <select id="skills" name="skills">
+            <option value="html">Html</option>
+            <option value="css">CSS</option>
+            <option value="js">JS</option>
+        </select>
+        <br><br>
+        <!--Text area input -->
+        <label for="comments">Your comments:</label>
+        <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Write your comments here...">
+        </textarea>
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+        <button>Cancel</button>
+    </form>
+</body>
+</html>
